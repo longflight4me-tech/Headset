@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+	<title>Headset Instructions</title>
+	<meta name="generator" content="LibreOffice 7.4.7.2 (Linux)" />
+	<meta name="author" content="David Longman" />
+	<meta name="created" content="2026-04-13T17:58:55.667855973" />
+	<meta name="changedby" content="David Longman" />
+	<meta name="changed" content="2026-04-13T18:03:07.086055540" />
+
+	<style type="text/css">
+		@page {
+			margin: 2cm
+		}
+
+		p {
+			margin-bottom: 0.25cm;
+			background: transparent
+		}
+
+		h1 {
+			margin-bottom: 0.21cm;
+			background: transparent;
+			font-family: "Liberation Sans", sans-serif;
+			font-size: 18pt
+		}
+
+		h2 {
+			margin-top: 0.35cm;
+			margin-bottom: 0.21cm;
+			background: transparent;
+			font-family: "Liberation Sans", sans-serif;
+			font-size: 16pt
+		}
+
+		td {
+			background: transparent;
+			border: 1px solid #666666;
+			padding: 0.05cm
+		}
+
+		p {
+			font-family: Liberation Sans, sans-serif;
+		}
+
+
+		/* Style the tab */
+		.tab {
+			overflow: hidden;
+			border: 1px solid #ccc;
+			background-color: #f1f1f1;
+		}
+
+		/* Style the buttons inside the tab */
+		.tab button {
+			background-color: inherit;
+			float: left;
+			border: none;
+			outline: none;
+			cursor: pointer;
+			padding: 14px 16px;
+			transition: 0.3s;
+			font-size: 17px;
+		}
+
+		/* Change background color of buttons on hover */
+		.tab button:hover {
+			background-color: #ddd;
+		}
+
+		/* Create an active/current tablink class */
+		.tab button.active {
+			background-color: #ccc;
+		}
+
+		/* Style the tab content */
+		.tabcontent {
+			display: none;
+			padding: 6px 12px;
+			border: 1px solid #ccc;
+			border-top: none;
+		}
+	</style>
+
+	<script>
+		function showContent(evt, contentID) {
+			var i, tabcontent, tablinks;
+			tabcontent = document.getElementsByClassName("tabcontent");
+			for (i = 0; i < tabcontent.length; i++) {
+				tabcontent[i].style.display = "none";
+			}
+			tablinks = document.getElementsByClassName("tablinks");
+			for (i = 0; i < tablinks.length; i++) {
+				tablinks[i].className = tablinks[i].className.replace(" active", "");
+			}
+			document.getElementById(contentID).style.display = "block";
+			evt.currentTarget.className += " active";
+		}
+	</script>
+
+	<audio id="welcome_tune" src="welcome.mp3"></audio>
+	<audio id="start_tune" src="start_tune.mp3"></audio>
+	<audio id="stop_tune" src="stop_tune.mp3"></audio>
+	<audio id="roger_tune" src="roger_tune.mp3"></audio>
+	<audio id="locked_on_tune" src="locked_on_tune.mp3"></audio>
+	<audio id="switch_connection_lost_tune" src="switch_connection_lost_tune.mp3"></audio>
+	<audio id="radio_connection_lost_tune" src="radio_connection_lost_tune.mp3"></audio>
+	<audio id="radio_scan_failed_tune" src="radio_scan_failed_tune.mp3"></audio>
+
+</head>
+
+<body lang="en-AU" dir="ltr">
+	<p align="center" style="margin-top: 0.42cm; margin-bottom: 0.21cm; font-size: 28pt;">
+		<b>Headset Instructions</b>
+	</p>
+
+	<div class="tab">
+		<button class="tablinks" onclick="showContent(event, 'Installation')">Installation</button>
+		<button class="tablinks" onclick="showContent(event, 'FingerSwitch')">Usage</button>
+		<button class="tablinks" onclick="showContent(event, 'Charging')">Charging</button>
+		<button class="tablinks" onclick="showContent(event, 'Configuration')">Configuration</button>
+		<button class="tablinks" onclick="showContent(event, 'TroubleShooting')">Trouble Shooting</button>
+	</div>
+
+	<div id="Installation" class="tabcontent">
+		<h1>Radio</h1>
+		<p>Install the dongle in the radio as shown.</p>
+		<p>
+			<img src="Instructions_html_17d56d30b78c27c8.jpg" width="345" height="484" />
+			<img src="Instructions_html_a6a5ae9e70b06956.jpg" width="269" height="484" />
+		</p>
+		<p>
+			<img src="warning-error-svgrepo-com.svg" width="16" height="16" />
+			There are two versions of the dongle. One suits Icom UHF radios. The
+			other suits Icom VHF radios. They are not interchangeable.
+		</p>
+
+
+		<h1>Helmet</h1>
+		<p>Install the headset in the helmet with the USB C charging port accessible.</p>
+		<p>
+			<img src="Instructions_html_fe1ac41597ec8ba3.jpg" width="286" height="214" />
+			<img src="Instructions_html_7b01521702eb8e4a.jpg" width="286" height="214" />
+		</p>
+		<p>
+			<img src="warning-error-svgrepo-com.svg" width="16" height="16" />
+			The helmet shell and lining may degrade the radio signal resulting in
+			frequent dropouts or difficulty connecting. In this case position the
+			circuit board with the antenna protruding below the edge of the
+			helmet. The antenna is the small black and white rectangle on the
+			raised edge of the circuit board next to the USB C charging port.
+		</p>
+	</div>
+
+	<div id="FingerSwitch" class="tabcontent">
+		<h1>Definitions</h1>
+		<table width="100%" cellpadding="0" cellspacing="0">
+			<tr>
+				<td width="29%" style="background: #b2b2b2;">
+					<p>Description</p>
+				</td>
+				<td style="background: #b2b2b2; border-left: none;">
+					<p>Sequence</p>
+				</td>
+			</tr>
+			<tr>
+				<td width="29%" style="border-top: none;">
+					<p>Short Press</p>
+				</td>
+				<td style="border-top: none; border-left: none;">
+					<p>Press button down for less than 1 second. A short press remains in effect for 5 seconds.</p>
+				</td>
+			</tr>
+			<tr>
+				<td width="29%" style="background: #eeeeee; border-top: none;">
+					<p>Hold Down</p>
+				</td>
+				<td style="background: #eeeeee; border-top: none; border-left: none;">
+					<p>Press button down for more than 1 second</p>
+				</td>
+			</tr>
+			<tr>
+				<td width="29%" style="border-top: none;">
+					<p>Short Release</p>
+				</td>
+				<td style="border-top: none; border-left: none;">
+					<p>Release button for less than 1 second</p>
+				</td>
+			</tr>
+			<tr>
+				<td width="29%" style="background: #eeeeee; border-top: none;">
+					<p>Release</p>
+				</td>
+				<td style="background: #eeeeee; border-top: none; border-left: none;">
+					<p>Release button for more than 1 second</p>
+				</td>
+			</tr>
+		</table>
+
+		<p><img src="Instructions_html_db7905f8f897d94e.png" width="643" height="297" /></p>
+
+
+		<h1>Turn On</h1>
+		<p>
+			Turn on radio with dongle installed.
+		</p>
+		<p>
+			With the finger switch in close proximity (1 metre or less) to
+			the headset, short press any button. The headset announces
+			<button onclick="document.getElementById('welcome_tune').play()"
+				style="cursor:pointer; display:inline-flex; align-items:center; justify-content:center;">
+				<img src="play-button-svgrepo-com.svg" width="20" height="20" />
+				&nbsp system starting
+			</button>
+			when it connects to the finger switch, followed by
+			<button onclick="document.getElementById('start_tune').play()"
+				style="cursor:pointer; display:inline-flex; align-items:center; justify-content:center;">
+				<img src="play-button-svgrepo-com.svg" width="20" height="20" />
+				&nbsp do-do-do-doop
+			</button>
+			when it connects to the radio.
+		</p>
+		<p>
+			<img src="info-svgrepo-com.svg" name="Image4 Copy 1" align="bottom" width="16" height="16" border="0" />
+			The vario may sound during the startup sequence. It takes approximately 5 seconds after the radio connects
+			to establish audio data transfer between the headset and the radio.
+		</p>
+
+		<h1>Turn Off</h1>
+
+		<p>The system can be powered down by holding down both buttons ➁ and ➂ simultaneously.</p>
+
+		<p>
+			The system powers down automatically if there is no transmit activity for a given time.
+			The time can be set in 0.5hr increments between 0.5hr and 4.0hr or disabled using the configuration tool.
+		</p>
+
+		<p>
+			The headset plays
+			<button onclick="document.getElementById('stop_tune').play()"
+				style="cursor:pointer; display:inline-flex; align-items:center; justify-content:center;">
+				<img src="play-button-svgrepo-com.svg" width="20" height="20" />
+				&nbsp doop-do-do-do
+			</button>
+			on power down.
+		</p>
+
+
+
+		<h1>Transmit</h1>
+		<p>Hold down button ➀ to transmit.</p>
+		<p>The status indicators on the headset and dongle blink red. The status indicator on the radio is red.</p>
+		<p>
+			Release button ➀ to stop transmitting. After 1 second
+			<button onclick="document.getElementById('roger_tune').play()"
+				style="cursor:pointer; display:inline-flex; align-items:center; justify-content:center;">
+				<img src="play-button-svgrepo-com.svg" width="20" height="20" />
+				&nbsp roger beep
+			</button>
+			is played to indicate the end of transmission.
+		</p>
+
+
+		<h1>Locking On</h1>
+		<p>While transmitting, short release button ➀. The headset is now locked on and button ➀ can be released.</p>
+		<p>
+			Every 30 seconds the headset announces
+			<button onclick="document.getElementById('locked_on_tune').play()"
+				style="cursor:pointer; display:inline-flex; align-items:center; justify-content:center;">
+				<img src="play-button-svgrepo-com.svg" width="20" height="20" />
+				&nbsp locked on
+			</button>
+			and the radio transmission is momentarily interrupted to reset the radio's built in 3 minute transmission
+			limit.
+		</p>
+
+
+		<h1>Locking Off</h1>
+		<p>Hold down button ➀ to return to normal transmit mode.</p>
+		<p>Release button ➀ to stop transmitting. After 1 second
+			<button onclick="document.getElementById('roger_tune').play()"
+				style="cursor:pointer; display:inline-flex; align-items:center; justify-content:center;">
+				<img src="play-button-svgrepo-com.svg" width="20" height="20" />
+				&nbsp roger beep
+			</button>
+			is played to indicate the end of transmission.
+		</p>
+
+
+		<h1>Increase Audio Volume</h1>
+		<p>Hold down button ➁. The volume increases at 3dB per second.</p>
+
+
+		<h1>Decrease Audio Volume</h1>
+		<p>Hold down button ➂. The volume decreases at 3dB per second.</p>
+
+
+		<h1>Increase Vario Volume</h1>
+		<p>Short press button ➁ then hold down button ➁. The vario volume increases at 3dB per second.</p>
+		<p>The vario beeps while adjusting the volume.</p>
+
+
+		<h1>Decrease Vario Volume</h1>
+		<p>Short press button ➂ then hold down button ➂. The vario volume decreases at 3dB per second.</p>
+		<p>The vario beeps while adjusting the volume.</p>
+		<p>To disable the vario, decrease its volume to zero.</p>
+	</div>
+
+
+	<div id="Charging" class="tabcontent">
+		<h1>Finger Switch</h1>
+		<p>The finger switch is fitted with a CR2032 coin cell. Under normal use it will last at least 5 years.</p>
+
+		<h1>Radio Dongle</h1>
+		<p>
+			The radio dongle has a small rechargeable LiPo cell.
+			It is trickle charged from the radio when in use.
+			Under normal use, no additional charging is necessary.
+		</p>
+		<p>
+			If the radio is transmitting or receiving at a high duty cycle, the cell may discharge.
+			It can be recharged from flat in about 14 by leaving the radio turned on in its charging cradle.
+			Ensure the headset is turned off to maximise the charge rate.
+			The cell should be recharged every 6 months if not in use.
+		</p>
+
+		<h1>Headset</h1>
+		<p>
+			The headset is powered by a 400mAh rechargeable LiPo cell.
+			Under normal use, the headset will run at least 10 hours per charge.
+			It is charged using the USB C charging port.
+			Any USB C charger can be used.
+			Charge time from flat is approximately 8 hours.
+			While charging, the red charge indicator is illuminated.
+			The cell should be recharged every 6 months if not in use.
+		</p>
+	</div>
+
+	<div id="Configuration" class="tabcontent">
+		<h1>Installation</h1>
+		<p>The app requires Android 10 or higher.</p>
+		<p>Click <a href="configuration.apk">configuration.apk</a> to download the app.</p>
+		<h2>Grant Permissions</h2>
+		<p>Grant all requested permissions to the app <img src="settingsminor-svgrepo-com.svg" width="20"
+				height="20" />➙Apps➙Configuration➙Permissions</p>
+		<h1>Launch the Application</h1>
+		<p>
+			Launch the app with the <img src="ic_launcher.webp" width="40" height="40" /> icon.
+			The app scans for and connects to a nearby headsets.
+			Once connected, the headset announces
+			<button onclick="document.getElementById('welcome_tune').play()"
+				style="cursor:pointer; display:inline-flex; align-items:center; justify-content:center;">
+				<img src="play-button-svgrepo-com.svg" width="20" height="20" />
+				&nbsp system starting
+			</button>
+			, the screen is updated with the current headset parameters and the helmet icon at the bottom of the screen
+			changes to green.
+
+		</p>
+		<h1></h1>
+		<div style="display: flex; justify-content: center;">
+			<div style="width: 50%; display: flex; flex-direction: column; ">
+				<div style="aspect-ratio: 0.5; overflow-y: auto; overflow-x: hidden;">
+					<img src="Configuration.webp" style="width: 100%" />
+				</div>
+				<img src="ConfigurationConnected.webp" style="width: 100%" />
+			</div>
+		</div>
+		<h2>Microphone Gain</h2>
+		<p>
+			Set a fixed microphone gain.
+			Note: this is disabled when ALC is enabled.
+		</p>
+		<h2>Automatic Level Control</h2>
+		<p>The microphone gain adjust automatically depending upon the sound level.</p>
+		<h2>Equalizer</h2>
+		<p>The 5 band equalizer is applied to the microphone.</p>
+		<h2>Variometer</h2>
+		<p>Note: The alarms have both on and off levels to suppress short duration clicks when operating near the
+			threshold.</p>
+		<h2>Automatic Power Off</h2>
+		<p>The system turns off automatically when there is no switch activity for the set time period.</p>
+		<p>Adjustable between 0.5hr and 4.0hr in 0.5hr increments, or disabled.</p>
+	</div>
+
+	<div id="TroubleShooting" class="tabcontent">
+		<table width="100%" cellpadding="0" cellspacing="0">
+			<tr>
+				<td width="29%" style="background: #b2b2b2;">
+					<p>Symptom</p>
+				</td>
+				<td style="background: #b2b2b2; border-left: none;">
+					<p>Causes/Solutions</p>
+				</td>
+			</tr>
+			<tr>
+				<td width="29%" style="border-top: none;">
+					<p>Headset does not wake on button press</p>
+				</td>
+				<td style="border-top: none; border-left: none;">
+					<p>Headset needs charging</p>
+					<p>Switch is too far from the headset or the signal is blocked</p>
+				</td>
+			</tr>
+			<tr>
+				<td width="29%" style="background: #eeeeee; border-top: none;">
+					<p>
+						<button onclick="document.getElementById('switch_connection_lost_tune').play()"
+							style="cursor:pointer; display:inline-flex; align-items:center; justify-content:center;">
+							<img src="play-button-svgrepo-com.svg" width="20" height="20" />
+							&nbsp switch connection lost
+						</button>
+					</p>
+				</td>
+				<td style="background: #eeeeee; border-top: none; border-left: none;">
+					<p>Switch is too far from the headset or the signal is blocked</p>
+				</td>
+			</tr>
+			<tr>
+				<td width="29%" style="border-top: none;">
+					<p>
+						<button onclick="document.getElementById('radio_connection_lost_tune').play()"
+							style="cursor:pointer; display:inline-flex; align-items:center; justify-content:center;">
+							<img src="play-button-svgrepo-com.svg" width="20" height="20" />
+							&nbsp radio connection lost
+						</button>
+					</p>
+				</td>
+				<td style="border-top: none; border-left: none;">
+					<p>Radio is too far from the headset or the signal is blocked</p>
+					<p>Radio is turned off</p>
+				</td>
+			</tr>
+			<tr>
+				<td width="29%" style="background: #eeeeee; border-top: none;">
+					<p>
+						<button onclick="document.getElementById('radio_scan_failed_tune').play()"
+							style="cursor:pointer; display:inline-flex; align-items:center; justify-content:center;">
+							<img src="play-button-svgrepo-com.svg" width="20" height="20" />
+							&nbsp radio scan failed
+						</button>
+					</p>
+				</td>
+				<td style="background: #eeeeee; border-top: none; border-left: none;">
+					<p>Radio is too far from the headset or the signal is blocked</p>
+					<p>Radio is turned off</p>
+				</td>
+			</tr>
+			<tr>
+				<td width="29%" style="border-top: none;">
+					<p>Crackling audio</p>
+				</td>
+				<td style="border-top: none; border-left: none;">
+					<p>Radio is too far from the headset or the signal is blocked</p>
+				</td>
+			</tr>
+			<tr>
+				<td width="29%" style="background: #eeeeee; border-top: none;">
+					<p>Not receiving audio</p>
+				</td>
+				<td style="background: #eeeeee; border-top: none; border-left: none;">
+					<p>Radio volume is set too low. Adjust to at least 50%.</p>
+				</td>
+			</tr>
+		</table>
+	</div>
+</body>
+
+</html>
